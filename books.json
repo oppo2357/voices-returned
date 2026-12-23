@@ -1,0 +1,140 @@
+[
+  {
+    "id": "de0972b0a566",
+    "url": "https://librivox.org/silvia-recuerdos-del-valois-by-gerard-de-nerval/",
+    "date": "2026-12-23T01:43:00+00:00",
+    "title": "Silvia (Recuerdos del Valois)",
+    "lang": "Spanish",
+    "runtime": "01:42:02",
+    "voices": [
+      "Victor Villarraza"
+    ],
+    "count": 1,
+    "author": "Gérard de Nerval"
+  },
+  {
+    "id": "8c770546d293",
+    "url": "https://librivox.org/the-master-of-the-day-of-judgment-by-leo-perutz/",
+    "date": "2026-12-22T01:43:00+00:00",
+    "title": "The Master of the Day of Judgment",
+    "lang": "English",
+    "runtime": "04:42:39",
+    "voices": [
+      "Ben Tucker"
+    ],
+    "count": 1,
+    "author": "Leo Perutz"
+  },
+  {
+    "id": "ee303726fdf0",
+    "url": "https://librivox.org/del-plata-al-niagara-by-paul-groussac/",
+    "date": "2026-12-22T01:43:00+00:00",
+    "title": "Del Plata al Niágara",
+    "lang": "Spanish",
+    "runtime": "17:26:07",
+    "voices": [
+      "Lu",
+      "Mongope",
+      "Olivia French"
+    ],
+    "count": 10,
+    "author": "Paul Groussac"
+  },
+  {
+    "id": "83ee9e877402",
+    "url": "https://librivox.org/shadowed-by-a-detective-or-the-woman-in-wax-by-rene-de-pont-jest/",
+    "date": "2026-12-22T01:43:00+00:00",
+    "title": "Shadowed by a Detective or The Woman in Wax",
+    "lang": "English",
+    "runtime": "07:23:57",
+    "voices": [
+      "Sonali Ekka"
+    ],
+    "count": 1,
+    "author": "René de Pont-Jest"
+  },
+  {
+    "id": "1b7c62559bc2",
+    "url": "https://librivox.org/ballade-of-the-winter-fireside-by-harrison-s-morris/",
+    "date": "2026-12-21T01:43:00+00:00",
+    "title": "Ballade of the Winter Fireside",
+    "lang": "English",
+    "runtime": "00:20:46",
+    "voices": [
+      "nighthawks",
+      "Bruce Kachuk",
+      "dc"
+    ],
+    "count": 12,
+    "author": "Harrison S. Morris"
+  },
+  {
+    "id": "9e0cc96e7b24",
+    "url": "https://librivox.org/winters-delights-by-thomas-campion/",
+    "date": "2026-12-21T01:43:00+00:00",
+    "title": "Winter's Delights",
+    "lang": "English",
+    "runtime": "00:15:01",
+    "voices": [
+      "nighthawks",
+      "Algy Pug",
+      "Anita Sloma-Martinez"
+    ],
+    "count": 11,
+    "author": "Thomas Campion"
+  },
+  {
+    "id": "f010c3eb85d1",
+    "url": "https://librivox.org/a-history-of-the-israelitish-nation-by-archibald-alexander/",
+    "date": "2026-12-21T01:43:00+00:00",
+    "title": "A History of the Israelitish Nation",
+    "lang": "English",
+    "runtime": "34:03:03",
+    "voices": [
+      "Adassa",
+      "Elijah Fisher",
+      "Mahi"
+    ],
+    "count": 21,
+    "author": "Archibald Alexander"
+  },
+  {
+    "id": "8b25bfa8c059",
+    "url": "https://librivox.org/drums-of-the-sunset-by-robert-e-howard/",
+    "date": "2026-12-21T01:43:00+00:00",
+    "title": "Drums of the Sunset",
+    "lang": "English",
+    "runtime": "01:10:05",
+    "voices": [
+      "Ben Tucker"
+    ],
+    "count": 1,
+    "author": "Robert E. Howard"
+  },
+  {
+    "id": "36b239dab77e",
+    "url": "https://librivox.org/poesias-de-la-senorita-dona-gertrudis-gomez-de-avellaneda-by-gertrudis-gomez-de-avellaneda/",
+    "date": "2026-12-21T01:43:00+00:00",
+    "title": "Poesías de la Señorita Doña Gertrudis Gómez de Avellaneda",
+    "lang": "Spanish",
+    "runtime": "03:02:51",
+    "voices": [
+      "mpinedag"
+    ],
+    "count": 1,
+    "author": "Gertrudis Gómez de Avellaneda"
+  },
+  {
+    "id": "078a633512d9",
+    "url": "https://librivox.org/babes-in-toyland-by-anna-alice-chapin/",
+    "date": "2026-12-19T01:43:00+00:00",
+    "title": "Babes in Toyland",
+    "lang": "English",
+    "runtime": "03:30:48",
+    "voices": [
+      "Barry Eads"
+    ],
+    "count": 1,
+    "author": "Anna Alice Chapin, Glen MacDonough"
+  }
+]
