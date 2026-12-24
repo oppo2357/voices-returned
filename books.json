@@ -1,5 +1,33 @@
 [
   {
+    "id": "f49c01d1c6c3",
+    "url": "https://librivox.org/old-surehand-iii-by-karl-may/",
+    "date": "2026-12-24T21:20:02+00:00",
+    "title": "Old Surehand III",
+    "author": "Karl May",
+    "lang": "German",
+    "runtime": "15:48:33",
+    "voices": [
+      "Katharina21"
+    ],
+    "count": 1
+  },
+  {
+    "id": "674dad8d2def",
+    "url": "https://librivox.org/the-gift-of-friendship-by-various/",
+    "date": "2026-12-24T21:20:02+00:00",
+    "title": "The Gift of Friendship",
+    "author": "Various",
+    "lang": "English",
+    "runtime": "03:49:36",
+    "voices": [
+      "Haselstav",
+      "ShrimpPhish",
+      "docdlmartin"
+    ],
+    "count": 12
+  },
+  {
     "id": "b9931ed8ecd9",
     "url": "https://librivox.org/los-piratas-de-la-malasia-by-emilio-salgari/",
     "date": "2026-12-23T11:35:45+00:00",
