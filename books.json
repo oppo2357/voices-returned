@@ -1,5 +1,48 @@
 [
   {
+    "id": "b9931ed8ecd9",
+    "url": "https://librivox.org/los-piratas-de-la-malasia-by-emilio-salgari/",
+    "date": "2026-12-23T11:35:45+00:00",
+    "title": "Los piratas de la Malasia",
+    "author": "Emilio Salgari",
+    "lang": "Spanish",
+    "runtime": "10:44:50",
+    "voices": [
+      "Epachuko",
+      "Fernando Falcoff",
+      "Iván Riveros"
+    ],
+    "count": 8
+  },
+  {
+    "id": "ac37695594c5",
+    "url": "https://librivox.org/christmas-short-works-collection-2026-by-various/",
+    "date": "2026-12-23T11:35:45+00:00",
+    "title": "Christmas Short Works Collection 2026",
+    "author": "Various",
+    "lang": "English",
+    "runtime": "07:01:05",
+    "voices": [
+      "Stacey Malcolm",
+      "Jane Doe",
+      "TriciaG"
+    ],
+    "count": 14
+  },
+  {
+    "id": "d30af5bc0b94",
+    "url": "https://librivox.org/saved-by-the-lifeboat-by-r-m-ballantyne/",
+    "date": "2026-12-23T11:35:45+00:00",
+    "title": "Saved by the Lifeboat",
+    "author": "R. M. Ballantyne",
+    "lang": "English",
+    "runtime": "02:24:07",
+    "voices": [
+      "JenNoel"
+    ],
+    "count": 1
+  },
+  {
     "id": "de0972b0a566",
     "url": "https://librivox.org/silvia-recuerdos-del-valois-by-gerard-de-nerval/",
     "date": "2026-12-23T01:43:00+00:00",
