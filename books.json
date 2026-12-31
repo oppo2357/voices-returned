@@ -1,5 +1,31 @@
 [
   {
+    "id": "5378ce0fbc16",
+    "url": "https://librivox.org/tom-swift-and-his-house-on-wheels-by-victor-appleton/",
+    "date": "2026-12-31T21:53:20+00:00",
+    "title": "Tom Swift and His House on Wheels",
+    "author": "Victor Appleton",
+    "lang": "English",
+    "runtime": "04:12:22",
+    "voices": [
+      "Kevin McAsh"
+    ],
+    "count": 1
+  },
+  {
+    "id": "e599e8e1b606",
+    "url": "https://librivox.org/cross-providences-by-j-williams-hopkins/",
+    "date": "2026-12-31T21:53:20+00:00",
+    "title": "Cross Providences",
+    "author": "J. Williams Hopkins",
+    "lang": "English",
+    "runtime": "04:57:55",
+    "voices": [
+      "Jeremy Burgess"
+    ],
+    "count": 1
+  },
+  {
     "id": "354239226625",
     "url": "https://librivox.org/costa-rica-pintoresca-by-manuel-argueello-mora/",
     "date": "2026-12-30T22:11:03+00:00",
